@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/baseline_home_24"
+            android:title="@string/anaSayfa" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/outline_account_box_24"
+            android:title="@string/profilim" />
+        <item
+            android:id="@+id/nav_completed"
+            android:icon="@drawable/outline_checklist_24"
+            android:title="@string/tamamlananGorevler" />
+    </group>
+
+    <item android:title="@string/uygulama">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/outline_settings_24"
+                android:title="@string/ayarlar2" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="@string/cikisYap" />
+        </menu>
+    </item>
+
+</menu>

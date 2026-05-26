@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Todo_project</string>
+    <string name="gorevler">Görevler</string>
+    <string name="todays_motivation">MOTİVASYON CÜMLESİ</string>
+    <string name="hint_motivation">Bir cümle ile kendine bir mesaj yaz...</string>
+    <string name="hint_date">17/02/2026</string>
+    <string name="date">Tarih :</string>
+    <string name="resim_yukle">Resim Yükle</string>
+    <string-array name="months_array">
+        <item>Ocak 2026</item>
+        <item>Şubat 2026</item>
+        <item>Mart 2026</item>
+        <item>Nisan 2026</item>
+        <item>Mayıs 2026</item>
+        <item>Haziran 2026</item>
+    </string-array>
+    <string name="giris_hosgeldin">Hoşgeldiniz!</string>
+    <string name="bilgilendirme">Henüz bir etkinliğiniz yok</string>
+    <string name="kullaniciAdi">Nisanur</string>
+    <string name="title_activity_main3">MainActivity3</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="ayarlar">AYARLAR</string>
+    <string name="genel">Genel</string>
+    <string name="karanlikTema">Karanlik Tema</string>
+    <string name="hesapVeGuvenlik">Hesap ve Güvenlik</string>
+    <string name="sifreDegis">Şifre Değiştir</string>
+    <string name="HesabiSil">Hesabı Sil</string>
+    <string name="yeniHesapOlustur">Yeni Hesap Oluştur</string>
+    <string name="fgresigteraciklama">Phoenix Agendaya katılmak için bilgilerinizi girin.</string>
+    <string name="adSoyad">Ad Soyad</string>
+    <string name="eposta">E-Posta Adresi</string>
+    <string name="sifre">Şifre</string>
+    <string name="sifretekrar">Şifre Tekrar</string>
+    <string name="kayitOl">Kayıt Ol</string>
+    <string name="girisYap">Giriş Yap</string>
+    <string name="hesapvarMi">Zaten bir hesabın var mı?</string>
+    <string name="tekrarHosGeldiniz">Tekrar Hoş Geldiniz</string>
+    <string name="sifremiUnuttum">Şifremi Unuttum</string>
+    <string name="hesapYokMu">Hesabınız Yok mu?</string>
+    <string name="uyeOl">Üye Ol</string>
+    <string name="sifremiUnuttumAciklama">Kayıtlı e-posta adresinizi girdiğinizde size bir sıfırlama bağlantısı göndereceğiz.</string>
+    <string name="baglantiGonder">Bağlantı Gönder</string>
+    <string name="giriseDon">Giriş ekranına dön</string>
+    <string name="yeniGorev">Yeni Görev</string>
+    <string name="yeniGorevEkle">Yeni Görev Ekle</string>
+    <string name="gorevBasligi">Görev Başlığı</string>
+    <string name="gorevDetay">Görev Detayı...</string>
+    <string name="iptal">İptal</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="profil">PROFİL</string>
+    <string name="ucretsizUye">Ücretsiz Üye</string>
+    <string name="hesapBilgileri">HESAP BİLGİLERİ</string>
+    <string name="kAdi">Kullanıcı Adı</string>
+    <string name="istatistik">İSTATİSTİKLER</string>
+    <string name="tamamlanan">Tamamlanan</string>
+    <string name="devamEden">Devam Eden</string>
+    <string name="bildirim">Bildirimler</string>
+    <string name="pAgendaKullanici">Phoenix Agenda Kullanıcısı</string>
+    <string name="anaSayfa">Ana Sayfa</string>
+    <string name="ayarlar2">Ayarlar</string>
+    <string name="cikisYap">Çıkış Yap</string>
+    <string name="uygulama">Uygulama</string>
+    <string name="profilim">Profilim</string>
+    <string name="tamamlananGorevler">Tamamlanan Görevler</string>
+
+
+</resources>

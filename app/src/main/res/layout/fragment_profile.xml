@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ProfileFragment"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/bg_color">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/profil"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.2"
+        android:textColor="@color/main_header"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center_horizontal"/>
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:orientation="horizontal"
+       android:layout_marginBottom="5dp">
+
+       <FrameLayout
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginStart="25dp"
+           android:layout_marginTop="20dp">
+
+           <androidx.cardview.widget.CardView
+               android:layout_width="100dp"
+               android:layout_height="100dp"
+               app:cardCornerRadius="50dp"
+               app:cardElevation="4dp">
+
+               <ImageView
+                   android:id="@+id/ivProfile"
+                   android:layout_width="match_parent"
+                   android:layout_height="match_parent"
+                   android:src="@drawable/foto"
+                   android:scaleType="centerCrop" />
+           </androidx.cardview.widget.CardView>
+
+           <androidx.cardview.widget.CardView
+               android:layout_width="42dp"
+               android:layout_height="42dp"
+               android:layout_gravity="bottom|end"
+               app:cardBackgroundColor="#FFFFFF"
+               app:cardCornerRadius="21dp"
+               app:cardElevation="6dp">
+
+               <ImageView
+                   android:id="@+id/UpdateProfile"
+                   android:layout_width="28dp"
+                   android:layout_height="28dp"
+                   android:layout_gravity="center"
+                   android:src="@drawable/outline_edit_24"
+                   app:tint="#A8D5BA" />
+           </androidx.cardview.widget.CardView>
+
+       </FrameLayout>
+
+       <LinearLayout
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:orientation="vertical"
+           android:layout_marginTop="80dp">
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:id="@+id/user_Name_ProfileFragment"
+               android:textSize="20sp"
+               android:text="@string/kullaniciAdi"
+               android:textStyle="bold"
+               android:textColor="@color/main_header"
+               android:layout_marginTop="10dp"
+               android:layout_marginStart="45dp"/>
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:text="@string/ucretsizUye"
+               android:textSize="15sp"
+               android:textColor="#7F8C8D"
+               android:layout_marginTop="15dp"
+               android:layout_gravity="end"
+               android:drawableStart="@drawable/outline_kid_star_24"
+               android:drawablePadding="8dp"/>
+       </LinearLayout>
+   </LinearLayout>
+    <View
+        android:layout_width="200dp"
+        android:layout_height="2dp"
+        android:background="#FF7043"
+        android:layout_marginHorizontal="15dp"
+        android:layout_gravity="end"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="10dp"
+        android:padding="10dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hesapBilgileri"
+            android:textStyle="bold|italic"
+            android:textSize="20sp"
+            android:textColor="@color/text_header"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:elevation="8dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="2dp"
+            app:cardCornerRadius="15dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:layout_margin="10dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="12dp"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:src="@drawable/outline_account_box_24"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="10dp"
+                        app:tint="#B53F5C"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_margin="8dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Adı Soyadı"
+                            android:textSize="15sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="10dp"/>
+                        <EditText
+                            android:id="@+id/Profile_user_name_surname"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Nisanur Türkmen"
+                            android:background="@android:color/transparent"
+                            android:enabled="false"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"/>
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#C3C2C2" android:layout_marginHorizontal="12dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="12dp"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:src="@drawable/outline_mail_24"
+                        app:tint="#673AB7"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="10dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_margin="8dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/eposta"
+                            android:textSize="15sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="10dp"/>
+                        <EditText
+                            android:id="@+id/etEmail_ProfileFragment"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="example@gmail.com"
+                            android:background="@android:color/transparent"
+                            android:enabled="false"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#C3C2C2" android:layout_marginHorizontal="12dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:paddingHorizontal="12dp"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:src="@drawable/outline_account_box_24"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="10dp"
+                        app:tint="#5A1123"/>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_margin="8dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Kulllanıcı Adı"
+                            android:textSize="15sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="10dp"/>
+                        <EditText
+                            android:id="@+id/Profile_userName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Nisanur"
+                            android:background="@android:color/transparent"
+                            android:enabled="false"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_complete_update"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tamamla"
+        android:layout_margin="20dp"
+        android:visibility="gone"
+        android:backgroundTint="#A8D5BA"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    android:background="@drawable/bg_color"
+    android:id="@+id/fragmentResigter"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/yeniHesapOlustur"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.2"
+        android:textColor="@color/main_header"
+        android:layout_marginTop="20dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/fgresigteraciklama"
+        android:textSize="14sp"
+        android:textColor="#777"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/etResigterName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Ad"
+        android:paddingLeft="20dp"
+        android:background="@drawable/rounded_input_field"
+        android:layout_marginBottom="16dp"
+        android:elevation="2dp" />
+    <EditText
+        android:id="@+id/etResigterSurname"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Soyad"
+        android:paddingLeft="20dp"
+        android:background="@drawable/rounded_input_field"
+        android:layout_marginBottom="16dp"
+        android:elevation="2dp" />
+
+    <EditText
+        android:id="@+id/etRegisterEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="@string/eposta"
+        android:paddingLeft="20dp"
+        android:background="@drawable/rounded_input_field"
+        android:layout_marginBottom="16dp"
+        android:elevation="2dp" />
+    <EditText
+        android:id="@+id/etRegisterKulAdi"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Kullanıcı Adı"
+        android:paddingLeft="20dp"
+        android:background="@drawable/rounded_input_field"
+        android:layout_marginBottom="16dp"
+        android:elevation="2dp" />
+
+    <EditText
+        android:id="@+id/etRegisterPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="@string/sifre"
+        android:inputType="textPassword"
+        android:paddingLeft="20dp"
+        android:background="@drawable/rounded_input_field"
+        android:layout_marginBottom="16dp"
+        android:elevation="2dp" />
+
+    <Button
+        android:id="@+id/btnSignUpSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="32dp"
+        android:text="@string/kayitOl"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_gradient_bg"
+        app:backgroundTint="@null" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hesapvarMi"
+            android:textColor="#777"
+            android:layout_marginEnd="10dp"/>
+
+        <TextView
+            android:id="@+id/GoToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/girisYap"
+            android:textColor="#749681"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>
